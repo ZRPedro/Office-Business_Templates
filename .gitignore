@@ -1,0 +1,31 @@
+#------------------------------------------------------------------------------
+# LaTeX build files
+#------------------------------------------------------------------------------
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.synctex(busy)
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+*.nav
+*.snm
+*.vrb
+*.xdv
+*.brf
+*.idx
+*.ilg
+*.ind
+*.acn
+*.acr
+*.alg
+
+# Uncomment if you do NOT want compiled PDFs committed.
+*.pdf

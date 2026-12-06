@@ -1,0 +1,81 @@
+%=============================================================================
+%  SHORT REPORT  --  content file
+%
+%  Fill in the report below. All formatting lives in shortreport.sty, so this
+%  file only contains the title, author, and text of the report.
+%
+%  Compile with pdflatex, twice, so the "Page X of Y" footer resolves.
+%=============================================================================
+\documentclass[11pt,a4paper]{article}
+
+% Loads the formatting package that sits next to this file.
+\usepackage{shortreport}
+
+%-----------------------------------------------------------------------------
+%  REPORT DETAILS  (edit these)
+%-----------------------------------------------------------------------------
+% Author details: the e-mail becomes a mailto: link automatically, and the name
+% is reused in the footer. Job title and e-mail are optional.
+\reportauthor{John Doe}
+\reportauthortitle{Senior Mechanical Engineer, Example Co.}
+\reportauthormail{john.doe@example.com}
+
+\title{Short Report Title}
+\date{\today}
+
+%=============================================================================
+\begin{document}
+
+\maketitle
+
+% Optional: a short abstract. Remove if not needed.
+\begin{abstract}
+  A one- to two-sentence summary of the report, stating the purpose and the
+  main finding.
+\end{abstract}
+
+\section{Introduction}
+Open with the context and the purpose of the report in a couple of sentences,
+then state what the reader will find in the following sections.
+Use \verb|\cite{...}| with a bibliography if references are required.
+
+\section{Method or Background}
+Describe the approach, data, or background needed to understand the results.
+Keep it short for a report of this length.
+
+\section{Results and Discussion}
+Present the findings. A small table or figure is often clearer than prose:
+
+% Example table (delete if unused).
+\begin{table}[h]
+  \centering
+  \begin{tabular}{lrr}
+    \toprule
+    Item        & Value A & Value B \\
+    \midrule
+    Example one & 12.4    & 3.1     \\
+    Example two & 18.9    & 5.7     \\
+    \bottomrule
+  \end{tabular}
+  \caption{A short, self-contained caption.}
+  \label{tab:example}
+\end{table}
+
+Refer to Table~\ref{tab:example} in the text. Discuss what the results mean
+and any limitations of the analysis.
+
+\section{Conclusion}
+Summarise the main takeaway in one or two sentences, and list any recommended
+next steps as a compact list if useful:
+\begin{itemize}[leftmargin=1.4em,itemsep=2pt,topsep=4pt]
+  \item First recommendation.
+  \item Second recommendation.
+\end{itemize}
+
+% Optional bibliography. Uncomment to use.
+% \section*{References}
+% \begin{thebibliography}{9}
+%   \bibitem{example} Author, A. \emph{Title}. Publisher, Year.
+% \end{thebibliography}
+
+\end{document}
